@@ -1,1 +1,5 @@
-test
+# Wiki
+* [Home](https://github.com/discopop-project/discopop/wiki)
+* [DiscoPoP Profiler](https://github.com/discopop-project/discopop/wiki/DiscoPoP-Profiler)
+* [Guide](https://github.com/discopop-project/discopop/wiki/Guide)
+* [Troubleshooting](https://github.com/discopop-project/discopop/wiki/Troubleshooting)
